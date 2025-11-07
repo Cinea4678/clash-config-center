@@ -41,3 +41,4 @@ rules:
   - DOMAIN-KEYWORD ,ftapp, XZVPN
   - DOMAIN-KEYWORD ,code.2502.info, XZVPN
   - DOMAIN-KEYWORD ,personal.ft.ft, XZVPN
+  - DOMAIN-KEYWORD ,es1.ft, XZVPN
